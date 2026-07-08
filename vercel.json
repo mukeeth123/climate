@@ -15,8 +15,12 @@
       "destination": "/api/index.py"
     },
     {
-      "source": "/(.*)",
+      "source": "/(.*\\..*)",
       "destination": "/frontend/build/web/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/frontend/build/web/index.html"
     }
   ]
 }
